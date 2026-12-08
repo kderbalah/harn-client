@@ -1,8 +1,11 @@
 {
   "client_id": "https://kderbalah.github.io/harn-client/harn-client.json",
   "client_name": "Harn",
+  "client_uri": "https://github.com/kderbalah",
+  "application_type": "native",
   "redirect_uris": ["http://127.0.0.1/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
-  "token_endpoint_auth_method": "none"
+  "token_endpoint_auth_method": "none",
+  "token_endpoint_auth_methods_supported": ["none"]
 }
